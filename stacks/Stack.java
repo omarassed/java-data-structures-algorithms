@@ -57,4 +57,21 @@ public class Stack {
         top = newNode;
         height++;
     }
+
+    public Node pop() {
+        /*
+        1. Check for edge case height == 0
+        2. Create variable for current value of top
+        3. If height >= 1 or more, to pop the current top value off the stack we need the new top to be whatever top.next is.
+        4. Decrement height.
+        5. Clean up temp.next by setting equal to null, return the popped temp.
+         */
+
+        if (height == 0) return null;
+        Node temp = top;
+        top = top.next;
+        temp.next = null;
+        height--;
+        return temp;
+    }
 }

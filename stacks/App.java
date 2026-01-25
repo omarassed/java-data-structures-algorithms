@@ -10,5 +10,8 @@ public class App {
         myStack.push(15);
         System.out.println();
         myStack.printStack();
+        System.out.println();
+        myStack.pop();
+        myStack.printStack();
     }
 }
