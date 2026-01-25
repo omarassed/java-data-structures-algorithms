@@ -3,7 +3,7 @@ package stacks;
 public class Stack {
 
     /*
-     Can represent a stack with a linked list, with the beginning of the linkedlist being the "top" of the stack.
+    Can represent a stack with a linked list, with the beginning of the linkedlist being the "top" of the stack.
     Adding/removing items from the beginning of the linkedlist are both O(1) operations, while only adding to end
     of a linked list is O(1). So there is no need to have a corresponding variable for "tail" in a stack.
     */
@@ -43,7 +43,7 @@ public class Stack {
         System.out.println("Height: " + height);
     }
 
-// Challenge: Create a method for pushing values onto a stack
+// Challenge: Create a method for pushing/popping values onto/off of a stack
 
     public void push(int value) {
         /*
