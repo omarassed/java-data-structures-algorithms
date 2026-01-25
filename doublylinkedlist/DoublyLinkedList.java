@@ -1,6 +1,4 @@
-package DoublyLinkedList;
-
-import LinkedList.LinkedList;
+package doublylinkedlist;
 
 public class DoublyLinkedList {
 

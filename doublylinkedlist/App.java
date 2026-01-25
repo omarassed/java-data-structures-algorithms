@@ -1,4 +1,4 @@
-package DoublyLinkedList;
+package doublylinkedlist;
 
 public class App {
     public static void main(String[] args) {
